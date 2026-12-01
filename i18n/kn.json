@@ -1,8 +1,10 @@
 {
 	"@metadata": {
 		"authors": [
+			"Srf123",
 			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
 		]
 	},
-	"wikiforum-save": "ಉಳಿಸಿ"
+	"wikiforum-save": "ಉಳಿಸಿ",
+	"wikiforum-pages": "{{PLURAL:$1|ಪುಟ|ಪುಟಗಳು}}:"
 }
