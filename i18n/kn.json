@@ -5,6 +5,11 @@
 			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
 		]
 	},
+	"wikiforum-anonymous": "ಅನಾಮಧೇಯ",
 	"wikiforum-save": "ಉಳಿಸಿ",
-	"wikiforum-pages": "{{PLURAL:$1|ಪುಟ|ಪುಟಗಳು}}:"
+	"wikiforum-write-thread": "ಹೊಸ ವಿಷಯ",
+	"wikiforum-pages": "{{PLURAL:$1|ಪುಟ|ಪುಟಗಳು}}:",
+	"wikiforum-add-category": "ವರ್ಗ ಸೇರಿಸಿ",
+	"wikiforum-edit-category": "ವರ್ಗ ಸಂಪಾದಿಸಿ",
+	"wikiforum-delete-category": "ವರ್ಗ ಅಳಿಸಿಹಾಕಿ"
 }
