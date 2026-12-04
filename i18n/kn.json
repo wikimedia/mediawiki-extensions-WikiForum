@@ -1,8 +1,15 @@
 {
 	"@metadata": {
 		"authors": [
-			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
+			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ",
+			"Srf123"
 		]
 	},
-	"wikiforum-save": "ಉಳಿಸಿ"
+	"wikiforum-anonymous": "ಅನಾಮಧೇಯ",
+	"wikiforum-save": "ಉಳಿಸಿ",
+	"wikiforum-write-thread": "ಹೊಸ ವಿಷಯ",
+	"wikiforum-pages": "{{PLURAL:$1|ಪುಟ|ಪುಟಗಳು}}:",
+	"wikiforum-add-category": "ವರ್ಗ ಸೇರಿಸಿ",
+	"wikiforum-edit-category": "ವರ್ಗ ಸಂಪಾದಿಸಿ",
+	"wikiforum-delete-category": "ವರ್ಗ ಅಳಿಸಿಹಾಕಿ"
 }
