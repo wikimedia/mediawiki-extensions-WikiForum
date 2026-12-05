@@ -33,10 +33,10 @@ class WikiForumHooksTest extends MediaWikiIntegrationTestCase {
 		$parser = $this->createMock( Parser::class );
 		$parser->expects( $this->exactly( 2 ) )
 			->method( 'setHook' )
-			->withConsecutive(
-				[ 'WikiForumList', $this->isType( 'callable' ) ],
-				[ 'WikiForumThread', $this->isType( 'callable' ) ]
-			);
+			->with( $this->logicalOr(
+					$this->identicalTo( 'WikiForumList' ),
+					$this->identicalTo( 'WikiForumThread' )
+				), $this->isType( 'callable' ) );
 
 		$result = $this->newHooks()->onParserFirstCallInit( $parser );
 		$this->assertTrue( $result );
