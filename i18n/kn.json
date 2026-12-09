@@ -5,6 +5,12 @@
 			"Srf123"
 		]
 	},
+	"wikiforum-anonymous": "ಅನಾಮಧೇಯ",
+	"wikiforum-name": "ಹೆಸರು:",
 	"wikiforum-save": "ಉಳಿಸಿ",
-	"wikiforum-pages": "{{PLURAL:$1|ಪುಟ|ಪುಟಗಳು}}:"
+	"wikiforum-write-thread": "ಹೊಸ ವಿಷಯ",
+	"wikiforum-pages": "{{PLURAL:$1|ಪುಟ|ಪುಟಗಳು}}:",
+	"wikiforum-add-category": "ವರ್ಗ ಸೇರಿಸಿ",
+	"wikiforum-edit-category": "ವರ್ಗ ಸಂಪಾದಿಸಿ",
+	"wikiforum-delete-category": "ವರ್ಗ ಅಳಿಸಿಹಾಕಿ"
 }
